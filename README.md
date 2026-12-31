@@ -18,7 +18,7 @@ The PWM Generator consists of two main functional blocks:
 
 ### RTL Schematic
 
-![PWM RTL Schematic](Simulation/pwm_schematic.png)
+![PWM RTL Schematic](Simulation/pwm_schematic.jpeg)
 
 ## Design Specifications
 
